@@ -55,3 +55,12 @@ test("refresh rotation: old token reuse revokes all", async () => {
 test("unknown route -> 404", async () => {
   assert.equal((await call("/nope")).status, 404);
 });
+test("root serves demo page, health ok", async () => {
+  const root = await fetch(base + "/");
+  assert.equal(root.status, 200);
+  assert.match(root.headers.get("content-type"), /text\/html/);
+  assert.match(await root.text(), /Auth \+ RBAC Starter/);
+  const js = await fetch(base + "/demo.js");
+  assert.equal(js.status, 200);
+  assert.equal((await call("/health")).status, 200);
+});

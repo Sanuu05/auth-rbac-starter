@@ -4,7 +4,7 @@ Production-style authentication and role-based access control for Node.js APIs �
 
 **Stack:** Node.js · Express · TypeScript · JWT · bcrypt · Zod · PostgreSQL-ready
 
-**Live demo:** https://auth-rbac-starter.onrender.com — try `GET /health`, then register/login via the API below. Note: this runs on Render's free tier, so the first request after ~15 minutes idle can take ~50 seconds to wake up. The demo uses an in-memory store, so registered users reset whenever the service restarts.
+**Live demo:** https://auth-rbac-starter.onrender.com — open it in a browser and use the register/login/RBAC demo forms on the page (or call the API below directly). Note: this runs on Render's free tier, so the first request after ~15 minutes idle can take ~50 seconds to wake up. The demo uses an in-memory store, so registered users reset whenever the service restarts.
 
 ## Features
 
